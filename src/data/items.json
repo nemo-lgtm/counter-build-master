@@ -1,0 +1,1029 @@
+{
+  "version": "16.12.1",
+  "counterItems": {
+    "mr": {
+      "label": "Magic Resist",
+      "reason": "Counter AP burst with magic resist.",
+      "items": [
+        {
+          "id": "3102",
+          "name": "Banshee's Veil",
+          "recipe": [
+            "1058",
+            "4632"
+          ],
+          "tree": [
+            {
+              "id": "1058",
+              "name": "Needlessly Large Rod",
+              "leaves": []
+            },
+            {
+              "id": "4632",
+              "name": "Verdant Barrier",
+              "leaves": [
+                {
+                  "id": "1052",
+                  "name": "Amplifying Tome"
+                },
+                {
+                  "id": "1033",
+                  "name": "Null-Magic Mantle"
+                },
+                {
+                  "id": "1052",
+                  "name": "Amplifying Tome"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3065",
+          "name": "Spirit Visage",
+          "recipe": [
+            "3211",
+            "3067"
+          ],
+          "tree": [
+            {
+              "id": "3211",
+              "name": "Spectre's Cowl",
+              "leaves": [
+                {
+                  "id": "1028",
+                  "name": "Ruby Crystal"
+                },
+                {
+                  "id": "1033",
+                  "name": "Null-Magic Mantle"
+                },
+                {
+                  "id": "1006",
+                  "name": "Rejuvenation Bead"
+                }
+              ]
+            },
+            {
+              "id": "3067",
+              "name": "Kindlegem",
+              "leaves": [
+                {
+                  "id": "1028",
+                  "name": "Ruby Crystal"
+                },
+                {
+                  "id": "2022",
+                  "name": "Glowing Mote"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4401",
+          "name": "Force of Nature",
+          "recipe": [
+            "1057",
+            "1028",
+            "3066"
+          ],
+          "tree": [
+            {
+              "id": "1057",
+              "name": "Negatron Cloak",
+              "leaves": [
+                {
+                  "id": "1033",
+                  "name": "Null-Magic Mantle"
+                }
+              ]
+            },
+            {
+              "id": "1028",
+              "name": "Ruby Crystal",
+              "leaves": []
+            },
+            {
+              "id": "3066",
+              "name": "Winged Moonplate",
+              "leaves": [
+                {
+                  "id": "1028",
+                  "name": "Ruby Crystal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3156",
+          "name": "Maw of Malmortius",
+          "recipe": [
+            "3155",
+            "3133"
+          ],
+          "tree": [
+            {
+              "id": "3155",
+              "name": "Hexdrinker",
+              "leaves": [
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "1033",
+                  "name": "Null-Magic Mantle"
+                },
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                }
+              ]
+            },
+            {
+              "id": "3133",
+              "name": "Caulfield's Warhammer",
+              "leaves": [
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "2022",
+                  "name": "Glowing Mote"
+                },
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "armor": {
+      "label": "Armor",
+      "reason": "Counter AD & crit with armor and slows.",
+      "items": [
+        {
+          "id": "3075",
+          "name": "Thornmail",
+          "recipe": [
+            "3076",
+            "1031",
+            "1028"
+          ],
+          "tree": [
+            {
+              "id": "3076",
+              "name": "Bramble Vest",
+              "leaves": [
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                },
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                }
+              ]
+            },
+            {
+              "id": "1031",
+              "name": "Chain Vest",
+              "leaves": [
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                }
+              ]
+            },
+            {
+              "id": "1028",
+              "name": "Ruby Crystal",
+              "leaves": []
+            }
+          ]
+        },
+        {
+          "id": "3143",
+          "name": "Randuin's Omen",
+          "recipe": [
+            "3082",
+            "1011"
+          ],
+          "tree": [
+            {
+              "id": "3082",
+              "name": "Warden's Mail",
+              "leaves": [
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                },
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                }
+              ]
+            },
+            {
+              "id": "1011",
+              "name": "Giant's Belt",
+              "leaves": [
+                {
+                  "id": "1028",
+                  "name": "Ruby Crystal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3110",
+          "name": "Frozen Heart",
+          "recipe": [
+            "3082",
+            "3024"
+          ],
+          "tree": [
+            {
+              "id": "3082",
+              "name": "Warden's Mail",
+              "leaves": [
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                },
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                }
+              ]
+            },
+            {
+              "id": "3024",
+              "name": "Glacial Buckler",
+              "leaves": [
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                },
+                {
+                  "id": "1027",
+                  "name": "Sapphire Crystal"
+                },
+                {
+                  "id": "2022",
+                  "name": "Glowing Mote"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3190",
+          "name": "Locket of the Iron Solari",
+          "recipe": [
+            "3067",
+            "1029",
+            "1033"
+          ],
+          "tree": [
+            {
+              "id": "3067",
+              "name": "Kindlegem",
+              "leaves": [
+                {
+                  "id": "1028",
+                  "name": "Ruby Crystal"
+                },
+                {
+                  "id": "2022",
+                  "name": "Glowing Mote"
+                }
+              ]
+            },
+            {
+              "id": "1029",
+              "name": "Cloth Armor",
+              "leaves": []
+            },
+            {
+              "id": "1033",
+              "name": "Null-Magic Mantle",
+              "leaves": []
+            }
+          ]
+        }
+      ]
+    },
+    "heal": {
+      "label": "Grievous Wounds",
+      "reason": "Counter healing & lifesteal with grievous wounds.",
+      "items": [
+        {
+          "id": "3123",
+          "name": "Executioner's Calling",
+          "recipe": [
+            "1036"
+          ],
+          "tree": [
+            {
+              "id": "1036",
+              "name": "Long Sword",
+              "leaves": []
+            }
+          ]
+        },
+        {
+          "id": "3165",
+          "name": "Morellonomicon",
+          "recipe": [
+            "3916",
+            "1026",
+            "3067"
+          ],
+          "tree": [
+            {
+              "id": "3916",
+              "name": "Oblivion Orb",
+              "leaves": [
+                {
+                  "id": "1052",
+                  "name": "Amplifying Tome"
+                }
+              ]
+            },
+            {
+              "id": "1026",
+              "name": "Blasting Wand",
+              "leaves": []
+            },
+            {
+              "id": "3067",
+              "name": "Kindlegem",
+              "leaves": [
+                {
+                  "id": "1028",
+                  "name": "Ruby Crystal"
+                },
+                {
+                  "id": "2022",
+                  "name": "Glowing Mote"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3076",
+          "name": "Bramble Vest",
+          "recipe": [
+            "1029",
+            "1029"
+          ],
+          "tree": [
+            {
+              "id": "1029",
+              "name": "Cloth Armor",
+              "leaves": []
+            },
+            {
+              "id": "1029",
+              "name": "Cloth Armor",
+              "leaves": []
+            }
+          ]
+        }
+      ]
+    },
+    "tank": {
+      "label": "Armor Penetration",
+      "reason": "Melt tanks with penetration and % damage.",
+      "items": [
+        {
+          "id": "6694",
+          "name": "Serylda's Grudge",
+          "recipe": [
+            "3133",
+            "3035"
+          ],
+          "tree": [
+            {
+              "id": "3133",
+              "name": "Caulfield's Warhammer",
+              "leaves": [
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "2022",
+                  "name": "Glowing Mote"
+                },
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                }
+              ]
+            },
+            {
+              "id": "3035",
+              "name": "Last Whisper",
+              "leaves": [
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3135",
+          "name": "Void Staff",
+          "recipe": [
+            "4630",
+            "1026"
+          ],
+          "tree": [
+            {
+              "id": "4630",
+              "name": "Blighting Jewel",
+              "leaves": [
+                {
+                  "id": "1052",
+                  "name": "Amplifying Tome"
+                }
+              ]
+            },
+            {
+              "id": "1026",
+              "name": "Blasting Wand",
+              "leaves": []
+            }
+          ]
+        },
+        {
+          "id": "3036",
+          "name": "Lord Dominik's Regards",
+          "recipe": [
+            "3035",
+            "6670"
+          ],
+          "tree": [
+            {
+              "id": "3035",
+              "name": "Last Whisper",
+              "leaves": [
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                }
+              ]
+            },
+            {
+              "id": "6670",
+              "name": "Noonquiver",
+              "leaves": [
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "1018",
+                  "name": "Cloak of Agility"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "burst": {
+      "label": "Survivability",
+      "reason": "Survive assassin burst with defensive items.",
+      "items": [
+        {
+          "id": "3157",
+          "name": "Zhonya's Hourglass",
+          "recipe": [
+            "1058",
+            "2420"
+          ],
+          "tree": [
+            {
+              "id": "1058",
+              "name": "Needlessly Large Rod",
+              "leaves": []
+            },
+            {
+              "id": "2420",
+              "name": "Seeker's Armguard",
+              "leaves": [
+                {
+                  "id": "1052",
+                  "name": "Amplifying Tome"
+                },
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                },
+                {
+                  "id": "1052",
+                  "name": "Amplifying Tome"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3026",
+          "name": "Guardian Angel",
+          "recipe": [
+            "2019",
+            "1038"
+          ],
+          "tree": [
+            {
+              "id": "2019",
+              "name": "Steel Sigil",
+              "leaves": [
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                },
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "1029",
+                  "name": "Cloth Armor"
+                }
+              ]
+            },
+            {
+              "id": "1038",
+              "name": "B. F. Sword",
+              "leaves": []
+            }
+          ]
+        },
+        {
+          "id": "3053",
+          "name": "Sterak's Gage",
+          "recipe": [
+            "1037",
+            "2021",
+            "1028"
+          ],
+          "tree": [
+            {
+              "id": "1037",
+              "name": "Pickaxe",
+              "leaves": []
+            },
+            {
+              "id": "2021",
+              "name": "Tunneler",
+              "leaves": [
+                {
+                  "id": "1036",
+                  "name": "Long Sword"
+                },
+                {
+                  "id": "1028",
+                  "name": "Ruby Crystal"
+                }
+              ]
+            },
+            {
+              "id": "1028",
+              "name": "Ruby Crystal",
+              "leaves": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": {
+    "1006": "Rejuvenation Bead",
+    "1011": "Giant's Belt",
+    "1018": "Cloak of Agility",
+    "1026": "Blasting Wand",
+    "1027": "Sapphire Crystal",
+    "1028": "Ruby Crystal",
+    "1029": "Cloth Armor",
+    "1031": "Chain Vest",
+    "1033": "Null-Magic Mantle",
+    "1036": "Long Sword",
+    "1037": "Pickaxe",
+    "1038": "B. F. Sword",
+    "1052": "Amplifying Tome",
+    "1057": "Negatron Cloak",
+    "1058": "Needlessly Large Rod",
+    "2019": "Steel Sigil",
+    "2021": "Tunneler",
+    "2022": "Glowing Mote",
+    "2420": "Seeker's Armguard",
+    "3024": "Glacial Buckler",
+    "3035": "Last Whisper",
+    "3066": "Winged Moonplate",
+    "3067": "Kindlegem",
+    "3076": "Bramble Vest",
+    "3082": "Warden's Mail",
+    "3133": "Caulfield's Warhammer",
+    "3155": "Hexdrinker",
+    "3211": "Spectre's Cowl",
+    "3916": "Oblivion Orb",
+    "4630": "Blighting Jewel",
+    "4632": "Verdant Barrier",
+    "6670": "Noonquiver"
+  },
+  "stages": [
+    {
+      "champ": "Veigar",
+      "champKey": "Veigar",
+      "lane": "mid",
+      "role": "Mid · AP Burst",
+      "cat": "mr",
+      "exclude": [
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "3089",
+          "name": "Rabadon's Deathcap"
+        },
+        {
+          "id": "6655",
+          "name": "Luden's Echo"
+        },
+        {
+          "id": "4645",
+          "name": "Shadowflame"
+        },
+        {
+          "id": "3135",
+          "name": "Void Staff"
+        }
+      ]
+    },
+    {
+      "champ": "Yasuo",
+      "champKey": "Yasuo",
+      "lane": "mid",
+      "role": "Mid · Crit AD",
+      "cat": "armor",
+      "exclude": [
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "3031",
+          "name": "Infinity Edge"
+        },
+        {
+          "id": "6676",
+          "name": "The Collector"
+        },
+        {
+          "id": "3046",
+          "name": "Phantom Dancer"
+        },
+        {
+          "id": "3072",
+          "name": "Bloodthirster"
+        }
+      ]
+    },
+    {
+      "champ": "Aatrox",
+      "champKey": "Aatrox",
+      "lane": "top",
+      "role": "Top · Healing Bruiser",
+      "cat": "heal",
+      "exclude": [
+        "armor",
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "6630",
+          "name": "Goredrinker"
+        },
+        {
+          "id": "6333",
+          "name": "Death's Dance"
+        },
+        {
+          "id": "3053",
+          "name": "Sterak's Gage"
+        }
+      ]
+    },
+    {
+      "champ": "Dr. Mundo",
+      "champKey": "DrMundo",
+      "lane": "top",
+      "role": "Top · HP Tank",
+      "cat": "tank",
+      "exclude": [],
+      "build": [
+        {
+          "id": "3084",
+          "name": "Heartsteel"
+        },
+        {
+          "id": "3068",
+          "name": "Sunfire Aegis"
+        },
+        {
+          "id": "3065",
+          "name": "Spirit Visage"
+        },
+        {
+          "id": "3075",
+          "name": "Thornmail"
+        }
+      ]
+    },
+    {
+      "champ": "Zed",
+      "champKey": "Zed",
+      "lane": "mid",
+      "role": "Mid · AD Assassin",
+      "cat": "burst",
+      "exclude": [
+        "armor"
+      ],
+      "build": [
+        {
+          "id": "6691",
+          "name": "Duskblade of Draktharr"
+        },
+        {
+          "id": "3142",
+          "name": "Youmuu's Ghostblade"
+        },
+        {
+          "id": "6694",
+          "name": "Serylda's Grudge"
+        }
+      ]
+    },
+    {
+      "champ": "Soraka",
+      "champKey": "Soraka",
+      "lane": "support",
+      "role": "Support · Healer",
+      "cat": "heal",
+      "exclude": [],
+      "build": [
+        {
+          "id": "3877",
+          "name": "Bloodsong"
+        },
+        {
+          "id": "3222",
+          "name": "Mikael's Blessing"
+        },
+        {
+          "id": "3011",
+          "name": "Chemtech Putrifier"
+        }
+      ]
+    },
+    {
+      "champ": "Malphite",
+      "champKey": "Malphite",
+      "lane": "top",
+      "role": "Top · Armor Tank",
+      "cat": "tank",
+      "exclude": [],
+      "build": [
+        {
+          "id": "3068",
+          "name": "Sunfire Aegis"
+        },
+        {
+          "id": "8001",
+          "name": "Anathema's Chains"
+        },
+        {
+          "id": "3076",
+          "name": "Bramble Vest"
+        },
+        {
+          "id": "3110",
+          "name": "Frozen Heart"
+        }
+      ]
+    },
+    {
+      "champ": "Katarina",
+      "champKey": "Katarina",
+      "lane": "mid",
+      "role": "Mid · AP Assassin",
+      "cat": "mr",
+      "exclude": [
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "4645",
+          "name": "Shadowflame"
+        },
+        {
+          "id": "6653",
+          "name": "Liandry's Torment"
+        },
+        {
+          "id": "3089",
+          "name": "Rabadon's Deathcap"
+        }
+      ]
+    },
+    {
+      "champ": "Tryndamere",
+      "champKey": "Tryndamere",
+      "lane": "top",
+      "role": "Top · Crit + Lifesteal",
+      "cat": "armor",
+      "exclude": [
+        "heal",
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "3031",
+          "name": "Infinity Edge"
+        },
+        {
+          "id": "3074",
+          "name": "Ravenous Hydra"
+        },
+        {
+          "id": "3046",
+          "name": "Phantom Dancer"
+        }
+      ]
+    },
+    {
+      "champ": "Volibear",
+      "champKey": "Volibear",
+      "lane": "jungle",
+      "role": "Jungle · Tank",
+      "cat": "tank",
+      "exclude": [],
+      "build": [
+        {
+          "id": "6653",
+          "name": "Liandry's Torment"
+        },
+        {
+          "id": "3068",
+          "name": "Sunfire Aegis"
+        },
+        {
+          "id": "3084",
+          "name": "Heartsteel"
+        }
+      ]
+    },
+    {
+      "champ": "Samira",
+      "champKey": "Samira",
+      "lane": "bot",
+      "role": "Bot · Lifesteal Crit",
+      "cat": "heal",
+      "exclude": [
+        "armor",
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "3031",
+          "name": "Infinity Edge"
+        },
+        {
+          "id": "3072",
+          "name": "Bloodthirster"
+        },
+        {
+          "id": "3074",
+          "name": "Ravenous Hydra"
+        }
+      ]
+    },
+    {
+      "champ": "Kassadin",
+      "champKey": "Kassadin",
+      "lane": "mid",
+      "role": "Mid · AP Hypercarry",
+      "cat": "mr",
+      "exclude": [
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "3040",
+          "name": "Seraph's Embrace"
+        },
+        {
+          "id": "3089",
+          "name": "Rabadon's Deathcap"
+        },
+        {
+          "id": "3157",
+          "name": "Zhonya's Hourglass"
+        }
+      ]
+    },
+    {
+      "champ": "Fiora",
+      "champKey": "Fiora",
+      "lane": "top",
+      "role": "Top · Healing Duelist",
+      "cat": "heal",
+      "exclude": [
+        "armor",
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "6691",
+          "name": "Duskblade of Draktharr"
+        },
+        {
+          "id": "6333",
+          "name": "Death's Dance"
+        },
+        {
+          "id": "3074",
+          "name": "Ravenous Hydra"
+        }
+      ]
+    },
+    {
+      "champ": "Sejuani",
+      "champKey": "Sejuani",
+      "lane": "jungle",
+      "role": "Jungle · CC Tank",
+      "cat": "tank",
+      "exclude": [],
+      "build": [
+        {
+          "id": "3068",
+          "name": "Sunfire Aegis"
+        },
+        {
+          "id": "3075",
+          "name": "Thornmail"
+        },
+        {
+          "id": "3065",
+          "name": "Spirit Visage"
+        }
+      ]
+    },
+    {
+      "champ": "LeBlanc",
+      "champKey": "Leblanc",
+      "lane": "mid",
+      "role": "Mid · AP Assassin",
+      "cat": "mr",
+      "exclude": [
+        "burst"
+      ],
+      "build": [
+        {
+          "id": "6655",
+          "name": "Luden's Echo"
+        },
+        {
+          "id": "4645",
+          "name": "Shadowflame"
+        },
+        {
+          "id": "3089",
+          "name": "Rabadon's Deathcap"
+        }
+      ]
+    }
+  ]
+}

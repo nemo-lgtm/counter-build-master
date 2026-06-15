@@ -1,0 +1,21 @@
+{
+  "name": "lol-counter-build-master",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LoL 카운터 아이템 조합 퀴즈 게임 (Vite + React)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch": "node scripts/fetch-ddragon.mjs ko_KR",
+    "build-data": "node scripts/build-game-data.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

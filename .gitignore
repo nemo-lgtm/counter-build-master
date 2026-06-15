@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+.vercel
+# 원본 ddragon 덤프(빌드 스크립트용, npm run fetch로 재생성 가능)
+src/data/ddragon-items.json
+src/data/ddragon-champion.json
+
+.claude/
+*.bak
